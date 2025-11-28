@@ -1,0 +1,6 @@
+/dev/.terraform/
+/prod/.terraform/
+/dev/*.tfstate
+/prod/*.tfstate
+/dev/*.tfstate.*
+/prod/*.tfstate.*
